@@ -16,7 +16,7 @@ Abre una terminal en la Pi y copia los comandos de uno en uno.
 2) DESCOMPRIMIR Y REVISAR
      cd ~ && python3 -m zipfile -e smmye-nodo*.zip . && cd smmye-nodo && ls -a
      grep -v TOKEN .env; grep -c _plantilla estacion.json
-   Debe salir SMMYE_API_URL=https://procurer-glaring-huddling.ngrok-free.dev/smmye  y un 1.
+   Debe salir SMMYE_API_URL=https://api-smmye.tiraparo.online  y un 1.
 
 3) INSTALAR
      sudo bash install.sh

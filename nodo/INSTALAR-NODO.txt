@@ -16,7 +16,7 @@ ANTES DE EMPEZAR
 
    (Todos los comandos con botón Copiar: https://smmye-app.pages.dev/guia
     Versión larga, directo a la API:
-     curl -fsSL https://procurer-glaring-huddling.ngrok-free.dev/smmye/api/nodo/instalar -o instalar-nodo.sh && bash instalar-nodo.sh )
+     curl -fsSL https://api-smmye.tiraparo.online/api/nodo/instalar -o instalar-nodo.sh && bash instalar-nodo.sh )
 
 2) CONTESTAR LO QUE PIDE
    - Usuario administrador del panel

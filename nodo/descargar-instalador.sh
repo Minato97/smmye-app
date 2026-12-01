@@ -4,7 +4,7 @@
 #   bash descargar-instalador.sh
 set -euo pipefail
 
-API="${SMMYE_API:-https://procurer-glaring-huddling.ngrok-free.dev/smmye/api}"
+API="${SMMYE_API:-https://api-smmye.tiraparo.online/api}"
 DESTINO="${1:-$HOME/smmye-nodo.zip}"
 H=(-H "Content-Type: application/json" -H "Accept: application/json" -H "ngrok-skip-browser-warning: 1")
 json() { python3 -c 'import json,sys; print(json.dumps(dict(zip(sys.argv[1::2], sys.argv[2::2]))))' "$@"; }
