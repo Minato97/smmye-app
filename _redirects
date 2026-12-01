@@ -1,6 +1,6 @@
-# Cloudflare Pages (y Netlify): desde que VITE_BASE="/" (dominio propio smmye.tiraparo.online
-# para GitHub Pages, ver public/CNAME), el build ya sirve todo desde la raíz, así que Cloudflare
-# Pages (smmye-app.pages.dev) no necesita reescribir ninguna ruta. GitHub Pages ignora este archivo.
+# Cloudflare Pages (smmye-app.pages.dev y el dominio propio smmye.tiraparo.online: mismo
+# proyecto, conectado por Git) sirve todo desde la raíz (VITE_BASE="/"), así que no hace
+# falta reescribir ninguna ruta de contenido. GitHub Pages ya no se usa para este sitio.
 # /smmye-app/* se deja como redirección de compatibilidad por si quedan enlaces viejos.
 # Direcciones cortas para la Raspberry Pi (caben en una línea del manual, que en PDF no se puede copiar bien si se parte):
 #   curl -fsSL https://smmye-app.pages.dev/i -o i.sh && bash i.sh    -> script de instalación de nodos (GET /api/nodo/instalar)
