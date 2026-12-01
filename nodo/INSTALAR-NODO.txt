@@ -62,7 +62,7 @@ SI SALEN LETRAS O SÍMBOLOS RAROS (Â°C, Ã¡, �)
     sudo sed -i 's/^# *es_MX.UTF-8 UTF-8/es_MX.UTF-8 UTF-8/' /etc/locale.gen && sudo locale-gen && sudo update-locale LANG=es_MX.UTF-8 LANGUAGE=es_MX:es LC_ALL=es_MX.UTF-8
     sudo sed -i 's/^CHARMAP=.*/CHARMAP="UTF-8"/' /etc/default/console-setup && sudo setupcon
   Si aún salen �: es la fuente de la consola de texto. El monitor usa caracteres simples solo; forzarlo: smmye-monitor --ascii
-  (Con botón Copiar: https://smmye-app.pages.dev/smmye-app/docs/comandos#letras )
+  (Con botón Copiar: https://smmye-app.pages.dev/docs/comandos#letras )
 
 ÚTILES
   smmye-monitor                                     cada sensor con su última medida, en vivo (Ctrl+C para salir)
@@ -72,10 +72,10 @@ SI SALEN LETRAS O SÍMBOLOS RAROS (Â°C, Ã¡, �)
   sudo systemctl restart smmye-agente               reiniciar el agente
   sudo systemctl stop smmye-agente                  detenerlo (p. ej. para volver a Estacion02.py)
 
-Panel SMMyE:  https://smmye-app.pages.dev/smmye-app/
+Panel SMMyE:  https://smmye.tiraparo.online/
 
 Guía completa en PDF (con ejemplos de cada pantalla): botón "Guía de instalación" en Nodos IoT del panel, o
-  https://smmye-app.pages.dev/smmye-app/docs/Guia_Instalacion_Nodos_SMMyE.pdf
+  https://smmye.tiraparo.online/docs/Guia_Instalacion_Nodos_SMMyE.pdf
 
 Ver esta guía en la Pi:
   curl -fsSL https://raw.githubusercontent.com/Minato97/smmye-app/main/nodo/INSTALAR-NODO.txt

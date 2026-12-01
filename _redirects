@@ -1,10 +1,11 @@
-# Cloudflare Pages (y Netlify): el build usa base "/smmye-app/" por GitHub Pages, así que en el
-# dominio de Pages (raíz) hay que reescribir /smmye-app/* a los archivos del repo. GitHub Pages ignora este archivo.
+# Cloudflare Pages (y Netlify): desde que VITE_BASE="/" (dominio propio smmye.tiraparo.online
+# para GitHub Pages, ver public/CNAME), el build ya sirve todo desde la raíz, así que Cloudflare
+# Pages (smmye-app.pages.dev) no necesita reescribir ninguna ruta. GitHub Pages ignora este archivo.
+# /smmye-app/* se deja como redirección de compatibilidad por si quedan enlaces viejos.
 # Direcciones cortas para la Raspberry Pi (caben en una línea del manual, que en PDF no se puede copiar bien si se parte):
 #   curl -fsSL https://smmye-app.pages.dev/i -o i.sh && bash i.sh    -> script de instalación de nodos (GET /api/nodo/instalar)
 #   https://smmye-app.pages.dev/guia                                 -> página de comandos con botón Copiar
-# Si cambia la URL de la API (ngrok), cambiarla también aquí.
+# Si cambia la URL de la API, cambiarla también aquí.
 /i               https://api-smmye.tiraparo.online/api/nodo/instalar    302
-/guia            /smmye-app/docs/comandos                                                    302
-/                /smmye-app/    302
-/smmye-app/*     /:splat        200
+/guia            /docs/comandos                                        302
+/smmye-app/*     /:splat                                                200
